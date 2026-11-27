@@ -20,6 +20,15 @@ window.HOMEPAGE_CONTENT = {
   ],
   publications: [
   {
+    "first": false,
+    "title": "Low-Data OOD Prediction of SAW Resonators with Simulation-Compensated Transfer Learning",
+    "authors": "Z. Ma, X. Liu, S. Chen, F. Qian, J. Zheng, N. J. Kim, T. J. Lee, H. K. Yang, and Y. Yang",
+    "venue": "arXiv preprint arXiv:2611.15140, November 11, 2026",
+    "doi": "https://doi.org/10.48550/arXiv.2611.15140",
+    "publisher": "https://arxiv.org/abs/2611.15140",
+    "scholar": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=8LHNVdIAAAAJ&citation_for_view=8LHNVdIAAAAJ:roLk4NBRz8UC"
+  },
+  {
     "first": true,
     "title": "Toward Intelligent Design and Measurement of MEMS Acoustic Wave Resonators",
     "authors": "X. Liu, T. Meng, S. Chen, T. H. Yang, J. Zhang, S. Gong, and Y. Yang",
